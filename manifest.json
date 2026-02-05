@@ -1,0 +1,9 @@
+{
+  "name": "Movement",
+  "version_number": "0.3.0",
+  "website_url": "https://discord.gg/DvErue4TDM",
+  "description": "Adds 6 fresh progression based movements to Valheim. Dash, Overdrive, Double Jump, Wall Kick, Blink, and Landing Roll.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
